@@ -35,6 +35,7 @@ You can find my CV <a href="https://ahajiabadi.github.io/assets/pdf/Ali_Hajiabad
   <li>
     <strong>Program Committee</strong>
     <ul>
+      <li>CCS: 2027</li>
       <li>S&amp;P: 2027</li>
       <li>ISCA: 2027, 2026</li>
       <li>uASC: 2027, 2026</li>
